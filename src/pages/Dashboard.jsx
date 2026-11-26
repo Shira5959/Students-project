@@ -2,17 +2,9 @@ import React, { useState } from 'react';
 import Header from '../components/Header';
 import Statistics from '../components/Statistics';
 import StudentList from '../components/StudentList';
-
-const initialStudents = [
-  { id: 1, name: 'רחלי כהן', grade: 95, attendance: 12, active: true },
-  { id: 2, name: 'שרה לוי', grade: 82, attendance: 10, active: true },
-  { id: 3, name: 'מיכל ישראלי', grade: 55, attendance: 6, active: false },
-  { id: 4, name: 'תמר אברהם', grade: 91, attendance: 12, active: true },
-  { id: 5, name: 'לאה מזרחי', grade: 58, attendance: 8, active: false }
-];
+import { students } from '../data/students'
 
 function Dashboard() {
-  const [students] = useState(initialStudents);
   const [filterActiveOnly, setFilterActiveOnly] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
   const [showStats, setShowStats] = useState(true);

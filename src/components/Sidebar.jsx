@@ -19,6 +19,9 @@ function Sidebar() {
           <li>
             <NavLink to="/excellent" style={activeStyle}>תלמידות מצטיינות</NavLink>
           </li>
+          <li>
+            <NavLink to="/users" style={activeStyle}>משתמשים</NavLink>
+          </li>
         </ul>
       </nav>
     </aside>

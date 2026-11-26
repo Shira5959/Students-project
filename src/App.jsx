@@ -6,6 +6,7 @@ import StudentDetails from './pages/StudentDetails'
 import ExcellentStudents from './pages/ExcellentStudents'
 import NotFound from './pages/NotFound'
 import './App.css'
+import Users from './pages/Users'
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="students" element={<Students />} />
           <Route path="students/:id" element={<StudentDetails />} />
           <Route path="excellent" element={<ExcellentStudents />} />
+          <Route path="users" element={<Users />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
