@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react'
 import { getAllUsersAxios } from '../services/userApi.services'
-import UserCard from '../components/UserCard'
+import UserCard from '../components/users/UserCard'
+import AddUser from '../components/users/AddUser'
+
 
 function Users() {
   const [users, setUsers] = useState([])
@@ -25,6 +27,8 @@ function Users() {
           <UserCard key={u.id} user={u} />
         ))}
       </div>
+
+      <AddUser />
     </>
   )
 }
